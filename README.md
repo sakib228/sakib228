@@ -2,9 +2,11 @@
 
 <!-- ================= HERO HEADER ================= -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:1E40AF,100:38BDF8&height=270&section=header&text=Md.%20Sakib%20Hossain&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=CSE%20Student%20%E2%80%A2%20Frontend%20Developer%20%E2%80%A2%20Problem%20Solver&descSize=17&descAlignY=58&animation=twinkling" alt="Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,45:1E40AF,100:38BDF8&height=280&section=header&text=Md.%20Sakib%20Hossain&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=CSE%20Student%20%E2%80%A2%20Frontend%20Developer%20%E2%80%A2%20Problem%20Solver&descSize=17&descAlignY=58&animation=fadeIn" alt="Header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&random=false&width=760&height=55&lines=Hi+there%2C+I'm+Sakib+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;JavaScript+%7C+React+%7C+Next.js+%E2%9A%A1;Building+Modern+%26+Responsive+Web+Apps+%F0%9F%9A%80;Code.+Learn.+Build.+Repeat.+%F0%9F%94%81" alt="Typing Animation"/>
+<a href="https://github.com/sakib228">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=55&lines=Hi+there%2C+I'm+Sakib+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;JavaScript+%7C+React+%7C+Next.js+%E2%9A%A1;Building+Modern+%26+Responsive+Web+Apps+%F0%9F%9A%80;Code.+Learn.+Build.+Repeat.+%F0%9F%94%81" alt="Typing Animation"/>
+</a>
 
 <br/>
 
@@ -23,6 +25,7 @@
 <img src="https://komarev.com/ghpvc/?username=sakib228&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge" alt="Profile Views"/>
 <img src="https://img.shields.io/github/followers/sakib228?label=Followers&style=for-the-badge&color=38BDF8&logo=github&logoColor=white" alt="Followers"/>
 <img src="https://img.shields.io/github/stars/sakib228?label=Stars&style=for-the-badge&color=1E40AF&logo=github&logoColor=white" alt="Stars"/>
+<img src="https://img.shields.io/github/repo-size/sakib228/sakib228?label=Repo%20Size&style=for-the-badge&color=0B1120" alt="Repo Size"/>
 
 </div>
 
@@ -38,7 +41,7 @@
 
 <br/>
 
-<img align="right" width="130" src="https://skillicons.dev/icons?i=js,react,html,css&perline=2&theme=dark" alt="Core Technologies"/>
+<img align="right" width="140" src="https://skillicons.dev/icons?i=js,react,html,css&perline=2&theme=dark" alt="Core Technologies"/>
 
 I'm **Md. Sakib Hossain**, a Computer Science & Engineering student at **Bangladesh University of Business and Technology (BUBT)**, passionate about building modern, responsive, and user-friendly web applications.
 
@@ -65,20 +68,8 @@ const sakib = {
   education: "B.Sc. in CSE @ BUBT",
   location: "Bangladesh 🇧🇩",
 
-  currentlyLearning: [
-    "JavaScript",
-    "React",
-    "Next.js",
-    "Node.js",
-    "MongoDB"
-  ],
-
-  interests: [
-    "Web Development",
-    "Data Structures & Algorithms",
-    "Problem Solving",
-    "Building Useful Projects"
-  ],
+  currentlyLearning: ["JavaScript", "React", "Next.js", "Node.js", "MongoDB"],
+  interests: ["Web Development", "DSA", "Problem Solving", "Building Useful Projects"],
 
   motto: "Code. Learn. Build. Repeat."
 };
@@ -129,6 +120,13 @@ const sakib = {
 | 📚 **English Janala** | English vocabulary learning app using API data | `JavaScript` `REST API` |
 | 💼 **Jobs Board Final** | Job listing and application interface | `React` |
 
+<!--
+  PIN CARDS (optional): replace REPO_NAME with your exact repo names, then uncomment.
+  <a href="https://github.com/sakib228/REPO_NAME">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=sakib228&repo=REPO_NAME&theme=tokyonight&hide_border=true&border_radius=12" alt="Pinned repo"/>
+  </a>
+-->
+
 <div align="center">
 
 <br/>
@@ -175,8 +173,16 @@ const sakib = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sakib228&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&border_radius=12" alt="GitHub Stats"/>
-<img height="170" src="https://streak-stats.demolab.com?user=sakib228&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sakib228&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&border_radius=12" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakib228&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Top Languages"/>
+
+<br/>
+
+<img height="170" src="https://streak-stats.demolab.com/?user=sakib228&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sakib228&bg_color=0D1117&color=38BDF8&line=1E40AF&point=FFFFFF&area=true&area_color=1E40AF&hide_border=true" alt="Activity Graph"/>
 
 <br/><br/>
 
@@ -265,4 +271,4 @@ I'm always open to learning, collaboration, and connecting with fellow developer
 
 <!-- ================= FOOTER ================= -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E40AF,100:020617&height=150&section=footer&animation=twinkling" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E40AF,100:020617&height=150&section=footer&animation=fadeIn" alt="Footer"/>
