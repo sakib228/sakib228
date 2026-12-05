@@ -17,18 +17,11 @@
 <a href="mailto:sakinhossainmd1@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-Contact-080D1A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
 </a>
-<!-- Portfolio: replace the URL below, then remove the comment markers -->
-<!--
-<a href="REPLACE_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-080D1A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=00A3FF" alt="Portfolio"/>
-</a>
--->
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=sakib228&label=PROFILE%20VIEWS&color=00A3FF&labelColor=080D1A&style=for-the-badge" alt="Profile views counter"/>
 <img src="https://img.shields.io/github/followers/sakib228?label=Followers&style=for-the-badge&color=8B5CF6&labelColor=080D1A&logo=github&logoColor=white" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/sakib228?label=Stars&style=for-the-badge&color=00A3FF&labelColor=080D1A&logo=github&logoColor=white" alt="GitHub stars"/>
 
 </div>
 
@@ -206,18 +199,21 @@ const sakib = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sakib228&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&border_radius=12&bg_color=080D1A&title_color=00A3FF&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub stats"/>
 <img height="165" src="https://streak-stats.demolab.com?user=sakib228&hide_border=true&border_radius=12&background=080D1A&ring=00A3FF&fire=8B5CF6&currStreakNum=FFFFFF&currStreakLabel=00A3FF&sideNums=FFFFFF&sideLabels=C9D1D9&dates=94A3B8" alt="GitHub streak"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakib228&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=080D1A&title_color=00A3FF&text_color=C9D1D9" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sakib228&bg_color=080D1A&color=00A3FF&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true" alt="Contribution activity graph"/>
+<img width="100%" src="https://ghchart.rshah.org/00A3FF/sakib228" alt="GitHub contribution chart"/>
+
+<!--
+  OPTIONAL: GitHub Stats + Top Languages cards.
+  The free public servers are often down. Uncomment ONLY after you
+  self-host github-readme-stats on your own Vercel and replace YOUR-VERCEL-APP.
 
 <br/><br/>
-
-<!-- Snake needs the GitHub Action (see setup notes). Repo name must be sakib228/sakib228 -->
-<img width="100%" src="https://raw.githubusercontent.com/sakib228/sakib228/output/github-snake-dark.svg" alt="GitHub contribution snake animation"/>
+<img height="165" src="https://YOUR-VERCEL-APP.vercel.app/api?username=sakib228&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&border_radius=12&bg_color=080D1A&title_color=00A3FF&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub stats"/>
+<img height="165" src="https://YOUR-VERCEL-APP.vercel.app/api/top-langs/?username=sakib228&layout=compact&hide_border=true&border_radius=12&langs_count=6&bg_color=080D1A&title_color=00A3FF&text_color=C9D1D9" alt="Most used languages"/>
+-->
 
 </div>
 
