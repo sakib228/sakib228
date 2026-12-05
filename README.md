@@ -40,7 +40,7 @@
 
 ## ✦ ABOUT ME
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
 
 </div>
 
@@ -128,7 +128,7 @@ An interactive project exploring the Coin Change problem and state-space concept
 
 A Python-related Coin Change project. The supplied live URL is currently the same as the State Space Explorer project.
 
-**Technologies:** Python (as identified in project title)
+**Technologies:** Python
 
 <a href="https://sakib228.github.io/coin-change-state-space-explorer-project/">
 <img src="https://img.shields.io/badge/LIVE%20DEMO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Coin Change demo"/>
@@ -271,14 +271,7 @@ More experiments, learning projects and development work are available in my Git
 
 <br/>
 
-### 03 / Language Distribution
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sakib228&theme=github_dark" alt="Repository language distribution"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sakib228&theme=github_dark" alt="Most committed languages"/>
-
-<br/>
-
-### 04 / Contribution Calendar
+### 03 / Contribution Calendar
 
 <img width="100%" src="https://ghchart.rshah.org/00A3FF/sakib228" alt="GitHub contribution calendar"/>
 
@@ -320,42 +313,69 @@ More experiments, learning projects and development work are available in my Git
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
 
-</div>
+<br/>
 
 <table width="100%">
 <tr>
+
 <td width="33%" valign="top" align="center">
 
 ### 🧠 Philosophy
 
-- Write clean code
-- Keep things simple
-- Learn by building
-- Focus on user experience
+<br/>
+
+**Write clean code**
+
+**Keep things simple**
+
+**Learn by building**
+
+**Focus on user experience**
 
 </td>
+
 <td width="33%" valign="top" align="center">
 
 ### 🎯 Current Focus
 
-- Advanced JavaScript
-- React development
-- Tailwind CSS
-- Modern frontend tools
+<br/>
+
+**Advanced JavaScript**
+
+**React development**
+
+**Tailwind CSS**
+
+**Modern frontend tools**
 
 </td>
+
 <td width="33%" valign="top" align="center">
 
 ### 🚀 Future Goals
 
-- Master frontend engineering
-- Build real-world applications
-- Explore full-stack development
-- Become a Software Engineer
+<br/>
+
+**Master frontend engineering**
+
+**Build real-world applications**
+
+**Explore full-stack development**
+
+**Become a Software Engineer**
 
 </td>
+
 </tr>
 </table>
+
+<br/>
+
+### ✨ My Development Philosophy
+
+*"Great software is built through continuous learning, thoughtful design, and consistent improvement."*
+
+</div>
 
 ---
 
@@ -363,17 +383,93 @@ More experiments, learning projects and development work are available in my Git
 
 <div align="center">
 
-## ✦ EDUCATION
+## ✦ EDUCATION & ACADEMIC BACKGROUND
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/DEGREE-B.Sc.%20in%20CSE-080D1A?style=for-the-badge&labelColor=6D28D9" alt="Bachelor of Science in CSE"/>
+<img src="https://img.shields.io/badge/ACADEMIC%20JOURNEY-CSE%20%7C%20SCIENCE-080D1A?style=for-the-badge&labelColor=6D28D9" alt="Academic journey"/>
 
-### Bangladesh University of Business and Technology
+<br/><br/>
 
-**BUBT — Bangladesh**
+<table width="100%">
+<tr>
+<td align="center" width="25%">
+
+🎓
+
+**B.Sc. in CSE**
+
+</td>
+<td align="center" width="45%">
+
+**Bangladesh University of Business and Technology**
+
+BUBT
+
+</td>
+<td align="center" width="30%">
+
+<code>Running</code>
+
+**CGPA: 3.51**
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+📘
+
+**HSC — Science**
+
+</td>
+<td align="center">
+
+**Govt. Yasin College**
+
+Faridpur
+
+</td>
+<td align="center">
+
+**2022**
+
+**GPA: 4.92**
+
+</td>
+</tr>
+
+<tr>
+<td align="center">
+
+📗
+
+**SSC — Science**
+
+</td>
+<td align="center">
+
+**Faridpur Zilla School**
+
+Faridpur
+
+</td>
+<td align="center">
+
+**2020**
+
+**GPA: 4.94**
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://img.shields.io/badge/University-BUBT-080D1A?style=for-the-badge&logo=google-scholar&logoColor=8B5CF6" alt="BUBT"/>
 
 </div>
 
