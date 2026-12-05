@@ -1,34 +1,23 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1E40AF,100:38BDF8&height=250&section=header&text=Md.%20Sakib%20Hossain&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=CSE%20Student%20%7C%20Frontend%20Developer%20%7C%20Problem%20Solver&descSize=17&descAlignY=56&animation=fadeIn" alt="Md. Sakib Hossain"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:1E40AF,100:38BDF8&height=250&section=header&text=Md.%20Sakib%20Hossain&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=CSE%20Student%20%E2%80%A2%20Frontend%20Developer%20%E2%80%A2%20Problem%20Solver&descSize=17&descAlignY=58&animation=twinkling" alt="Header" />
 
-<a href="https://github.com/sakib228">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=55&lines=Hi+there%2C+I%27m+Sakib+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;JavaScript+%7C+React+%7C+Next.js+%E2%9A%A1;Building+Modern+%26+Responsive+Web+Apps+%F0%9F%9A%80;Code.+Learn.+Build.+Repeat.+%F0%9F%94%81" alt="Typing Animation"/>
+<a href="https://github.com/YOUR-USERNAME">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&height=50&lines=Hi+there%2C+I'm+Sakib+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;JavaScript+%7C+React+%7C+Next.js;Building+Modern%2C+Responsive+Web+Apps;Code.+Learn.+Build.+Repeat." alt="Typing animation" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Role-Frontend_Developer-1E40AF?style=flat-square" alt="Role"/>
-<img src="https://img.shields.io/badge/Education-CSE_%40_BUBT-38BDF8?style=flat-square" alt="Education"/>
-<img src="https://img.shields.io/badge/Location-Bangladesh-006A4E?style=flat-square" alt="Location"/>
-<img src="https://img.shields.io/badge/Status-Learning_%26_Building-0B1120?style=flat-square" alt="Status"/>
+<a href="https://github.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/md-sakib-hossain-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sakinhossainmd1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<br/><br/>
+<br/>
 
-<a href="https://www.linkedin.com/in/md-sakib-hossain-dev/"><img height="40" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/></a>
-&nbsp;
-<a href="mailto:sakinhossainmd1@gmail.com"><img height="40" src="https://skillicons.dev/icons?i=gmail" alt="Gmail"/></a>
-&nbsp;
-<a href="https://www.instagram.com/md_sakib_dev/"><img height="40" src="https://skillicons.dev/icons?i=instagram" alt="Instagram"/></a>
-&nbsp;
-<a href="https://www.youtube.com/channel/UCSOKP5exnuXHptNcypAQfLg"><img height="40" src="https://skillicons.dev/icons?i=youtube" alt="YouTube"/></a>
-&nbsp;
-<a href="https://www.facebook.com/sheikh.sakibhossain.HULK"><img height="40" src="https://skillicons.dev/icons?i=facebook" alt="Facebook"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sakib228&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/sakib228?label=Followers&style=flat-square&color=38BDF8" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/YOUR-USERNAME?label=Followers&style=flat-square&color=38BDF8&logo=github" alt="Followers" />
+<img src="https://img.shields.io/github/stars/YOUR-USERNAME?label=Stars&style=flat-square&color=38BDF8&logo=github" alt="Stars" />
+<img src="https://img.shields.io/github/last-commit/YOUR-USERNAME/YOUR-USERNAME?label=Last%20Update&style=flat-square&color=1E40AF" alt="Last update" />
 
 </div>
 
@@ -36,149 +25,89 @@
 
 ## 👋 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-I'm **Md. Sakib Hossain**, a Computer Science & Engineering student at **Bangladesh University of Business and Technology (BUBT)**, passionate about building modern, responsive, and user-friendly web applications.
-
-I enjoy exploring new technologies, solving programming problems, and turning ideas into real-world projects.
-
-- 💻 Interested in **Frontend & Full-Stack Development**
-- ⚡ Strengthening **JavaScript** fundamentals through daily practice
-- ⚛️ Learning **React** and modern frontend technologies
-- 🧩 Practicing **Data Structures & Algorithms**
-- 🚀 Building projects to level up my skills
-- 🎯 Working towards becoming a better software developer
-
-</td>
-<td width="40%" valign="top">
-
-```javascript
+```js
 const sakib = {
   name: "Md. Sakib Hossain",
-  role: "Frontend Developer",
-  education: "B.Sc. CSE @ BUBT",
-  location: "Bangladesh",
-  learning: [
-    "JavaScript", "React",
-    "Next.js", "Node.js",
-    "MongoDB"
-  ],
-  interests: [
-    "Web Development",
-    "DSA", "Problem Solving"
-  ],
-  motto: "Code. Learn. Build. Repeat."
+  role: "Frontend Developer (in the making)",
+  education: "B.Sc. in CSE @ BUBT",
+  location: "Bangladesh 🇧🇩",
+  currentlyLearning: ["React", "Next.js", "Node.js", "MongoDB"],
+  interests: ["Web Development", "Data Structures", "Algorithms", "Problem Solving"],
+  motto: "Code. Learn. Build. Repeat.",
 };
 ```
 
-</td>
-</tr>
-</table>
+I'm a Computer Science & Engineering student at **Bangladesh University of Business and Technology (BUBT)**, passionate about building responsive, user-friendly web applications. I completed **Programming Hero Level 1 (Frontend Development)** and I'm now leveling up with React, Next.js and the backend side of the web.
 
 <br/>
 
-## 🧰 Tech Stack & Tools
+## 🧰 Tech Stack
+
+<div align="center">
 
 <table>
-<tr>
-<td width="22%"><b>💻 Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark" alt="Languages"/></td>
-</tr>
-<tr>
-<td><b>🎨 Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs&theme=dark" alt="Frontend"/></td>
-</tr>
-<tr>
-<td><b>⚙️ Backend & DB</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql&theme=dark" alt="Backend and Database"/></td>
-</tr>
-<tr>
-<td><b>🛠️ Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Tools"/></td>
-</tr>
+  <tr>
+    <td align="center" width="160"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,java,python,js&theme=dark" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs&theme=dark" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend & Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,mongodb&theme=dark" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools" /></td>
+  </tr>
 </table>
+
+</div>
 
 <br/>
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🧑‍💻 Hero Dev Portfolio
-Personal portfolio showcasing my skills and projects.
+| Project | What it does | Tech | Code |
+|:---|:---|:---|:---:|
+| 🧑‍💻 **Hero Dev Portfolio** | Personal portfolio website to showcase my work | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🔎 View](https://github.com/YOUR-USERNAME?tab=repositories&q=portfolio) |
+| 💸 **Payoo** | Clean digital payment interface | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | [🔎 View](https://github.com/YOUR-USERNAME?tab=repositories&q=payoo) |
+| 🏏 **BPL Dream 11 Resource** | Cricket fantasy resource platform | ![Web](https://img.shields.io/badge/Web_Development-38BDF8?style=flat-square) | [🔎 View](https://github.com/YOUR-USERNAME?tab=repositories&q=bpl) |
+| 📚 **English Janala** | Educational web app for learning English vocabulary | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![API](https://img.shields.io/badge/REST_API-2563EB?style=flat-square) | [🔎 View](https://github.com/YOUR-USERNAME?tab=repositories&q=janala) |
+| 💼 **Jobs Board Final** | Job listing and application interface | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) | [🔎 View](https://github.com/YOUR-USERNAME?tab=repositories&q=jobs) |
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=000000)
+<a href="https://github.com/YOUR-USERNAME?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_All_Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" />
+</a>
 
-</td>
-<td width="50%" valign="top">
+</div>
 
-### 💸 Payoo
-Interactive digital payment interface.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=000000)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🏏 BPL Dream 11 Resource
-Cricket fantasy resource platform.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=000000)
-
-</td>
-<td valign="top">
-
-### 📚 English Janala
-English vocabulary learning app using API data.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&labelColor=000000)
-![REST API](https://img.shields.io/badge/REST_API-0B1120?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 💼 Jobs Board Final
-Job listing and application interface.
-
-![React](https://img.shields.io/badge/React-087EA4?style=flat-square)
-
-</td>
-<td valign="top">
-
-### 🔎 And more...
-Check out all my work on GitHub.
-
-[![Repositories](https://img.shields.io/badge/All_Repositories-1E40AF?style=flat-square&logo=github&logoColor=white)](https://github.com/sakib228?tab=repositories)
-
-</td>
-</tr>
-</table>
+<!--
+TIP: Once you know each repo's exact name, replace a "View" link with:
+https://github.com/YOUR-USERNAME/REPO-NAME
+To show a live demo too, add a new column like: [🌐 Live](https://your-site.netlify.app)
+-->
 
 <br/>
 
 ## 🎯 Current Focus
 
+<div align="center">
+
 | Area | Goal | Status |
 |:---|:---|:---:|
-| ⚡ **JavaScript** | Master core and advanced concepts | ![In Progress](https://img.shields.io/badge/In_Progress-22C55E?style=flat-square) |
-| ⚛️ **React** | Build component-based applications | ![In Progress](https://img.shields.io/badge/In_Progress-22C55E?style=flat-square) |
-| 🌐 **Next.js** | Explore modern full-stack development | ![Exploring](https://img.shields.io/badge/Exploring-38BDF8?style=flat-square) |
-| 🟢 **Node.js** | Understand backend fundamentals | ![Exploring](https://img.shields.io/badge/Exploring-38BDF8?style=flat-square) |
-| 🗄️ **MongoDB** | Learn database fundamentals | ![Exploring](https://img.shields.io/badge/Exploring-38BDF8?style=flat-square) |
-| 🧩 **DSA** | Improve problem-solving skills | ![Ongoing](https://img.shields.io/badge/Ongoing-1E40AF?style=flat-square) |
-| 🎨 **UI/UX** | Create responsive interfaces | ![Ongoing](https://img.shields.io/badge/Ongoing-1E40AF?style=flat-square) |
+| ⚡ **JavaScript** | Master fundamentals and advanced concepts | ![](https://img.shields.io/badge/-In_Progress-38BDF8?style=flat-square) |
+| ⚛️ **React** | Build modern, component-driven apps | ![](https://img.shields.io/badge/-In_Progress-38BDF8?style=flat-square) |
+| 🌐 **Next.js & Node.js** | Move toward full-stack development | ![](https://img.shields.io/badge/-Exploring-1E40AF?style=flat-square) |
+| 🗄️ **MongoDB** | Learn backend and database fundamentals | ![](https://img.shields.io/badge/-Exploring-1E40AF?style=flat-square) |
+| 🎨 **UI / UX** | Improve responsive design skills | ![](https://img.shields.io/badge/-Ongoing-2563EB?style=flat-square) |
+| 🧩 **DSA** | Practice problem-solving consistently | ![](https://img.shields.io/badge/-Ongoing-2563EB?style=flat-square) |
+
+</div>
 
 <br/>
 
@@ -186,16 +115,50 @@ Check out all my work on GitHub.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sakib228&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=12" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakib228&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Top Languages"/>
+<!-- Stats + Top languages (auto switch for dark / light mode) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=default&hide_border=true&rank_icon=github&count_private=true" />
+  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=default&hide_border=true&langs_count=8" />
+  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</picture>
 
 <br/>
 
-<img width="98%" src="https://streak-stats.demolab.com/?user=sakib228&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak"/>
+<!-- Streak -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=default&hide_border=true" />
+  <img width="70%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" />
+</picture>
 
-<br/><br/>
+<br/>
 
-<img width="98%" src="https://ghchart.rshah.org/38BDF8/sakib228" alt="Contribution Chart"/>
+<!-- Contribution graph -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=minimal&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+  <img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" />
+</picture>
+
+</div>
+
+<br/>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<!-- Generated automatically by the GitHub Action in .github/workflows/snake.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
@@ -203,22 +166,42 @@ Check out all my work on GitHub.
 
 ## 🎓 Education
 
-| | Qualification | Institution | Result |
-|:-:|:---|:---|:-:|
-| 🎓 | **B.Sc. in CSE** *(Running)* | Bangladesh University of Business and Technology | CGPA **3.51** |
-| 📘 | **HSC (Science), 2022** | Govt. Yasin College, Faridpur | GPA **4.92** |
-| 📗 | **SSC (Science), 2020** | Faridpur Zilla School | GPA **4.94** |
+<div align="center">
+
+| Qualification | Institution | Result |
+|:---|:---|:---:|
+| 🎓 **B.Sc. in CSE** *(Running)* | Bangladesh University of Business and Technology | CGPA **3.51** |
+| 📘 **HSC (Science)**, 2022 | Govt. Yasin College, Faridpur | GPA **4.92** |
+| 📗 **SSC (Science)**, 2020 | Faridpur Zilla School | GPA **4.94** |
+
+</div>
 
 <br/>
 
 ## 🌍 Languages
 
-![Bangla](https://img.shields.io/badge/Bangla-Native-006A4E?style=for-the-badge)
-![English](https://img.shields.io/badge/English-Intermediate-1E40AF?style=for-the-badge)
+<div align="center">
+
+| Language | Level |
+|:---|:---|
+| 🇧🇩 **Bangla** | Native |
+| 🇬🇧 **English** | Intermediate |
+
+</div>
 
 <br/>
 
+## 🤝 Let's Connect
+
 <div align="center">
+
+<a href="mailto:sakinhossainmd1@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/md-sakib-hossain-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/md_sakib_dev/?hl=en"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.youtube.com/channel/UCSOKP5exnuXHptNcypAQfLg"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.facebook.com/sheikh.sakibhossain.HULK"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+
+<br/><br/>
 
 ### 💡 Developer Philosophy
 
@@ -226,10 +209,10 @@ Check out all my work on GitHub.
 
 *Every line of code is another step forward.*
 
-I'm always open to learning, collaboration, and connecting with fellow developers.
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=94A3B8&center=true&vCenter=true&width=550&height=40&lines=Thanks+for+stopping+by!+%E2%9C%A8;Open+to+collaboration+%26+learning+opportunities" alt="Footer Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1000&color=94A3B8&center=true&vCenter=true&repeat=true&width=520&lines=Thanks+for+stopping+by!+%E2%9C%A8;Open+to+collaboration+and+learning+opportunities." alt="Footer typing animation" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,45:1E40AF,100:0B1120&height=130&section=footer" alt="Footer" />
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E40AF,100:020617&height=130&section=footer&animation=fadeIn" alt="Footer"/>
