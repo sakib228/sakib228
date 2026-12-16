@@ -273,7 +273,7 @@ More experiments, learning projects and development work are available in my Git
 
 ### 03 / Contribution Calendar
 
-<img width="100%" src="https://ghchart.rshah.org/00A3FF/sakib228" alt="GitHub contribution calendar"/>
+<img width="100%" src="https://github-contributions.vercel.app/api/v1/sakib228?format=png" alt="GitHub contribution calendar"/>
 
 <sub>Contribution activity is based on GitHub's public contribution data.</sub>
 
