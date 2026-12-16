@@ -273,11 +273,9 @@ More experiments, learning projects and development work are available in my Git
 
 ### 03 / Contribution Calendar
 
-<img width="100%" src="https://github-contributions.vercel.app/api/v1/sakib228?format=png" alt="GitHub contribution calendar"/>
+<img width="100%" src="https://contribkit.app/user/sakib228.svg" alt="GitHub Dynamic Contribution Calendar"/>
 
-<sub>Contribution activity is based on GitHub's public contribution data.</sub>
-
-</div>
+<sub>Contribution activity updates automatically from GitHub's public contribution data.</sub>
 
 ---
 
