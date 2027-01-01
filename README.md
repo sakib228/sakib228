@@ -225,16 +225,32 @@ More experiments, learning projects and development work are available in my Git
 
 <br/>
 
+
 <!-- ================= LIVE PROJECT COLLECTION ================= -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=650&height=45&lines=%E2%9C%A6+LIVE+PROJECT+COLLECTION" alt="Live Project Collection"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=650&height=50&lines=%E2%9C%A6+LIVE+PROJECT+COLLECTION" alt="Live Project Collection"/>
+</p>
 
-<img src="https://img.shields.io/badge/Total%20Live%20Projects-13-7C3AED?style=flat-square&labelColor=0B1020" alt="13 live projects"/>
-<img src="https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-06B6D4?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Hosted on GitHub Pages"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Total%20Live%20Projects-13-7C3AED?style=flat-square&labelColor=0B1020" alt="13 live projects"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-06B6D4?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Hosted on GitHub Pages"/>
+</p>
 
-<br/><br/>
+<br/>
+
+<!-- ================= HTML MASTERY ================= -->
+
+### 🧱 HTML Mastery Projects
+
+<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:8B5CF6&height=4&section=header&animation=fadeIn" alt="HTML Mastery animated divider"/>
+
+<br/>
+
+</div>
 
 <!-- ================= HTML MASTERY ================= -->
 
