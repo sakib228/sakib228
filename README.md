@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <!-- ================= HERO ================= -->
@@ -228,7 +229,7 @@ More experiments, learning projects and development work are available in my Git
 
 <div align="center">
 
-### 🌐 Live Project Collection
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2800&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=650&height=45&lines=%E2%9C%A6+LIVE+PROJECT+COLLECTION" alt="Live Project Collection"/>
 
 <img src="https://img.shields.io/badge/Total%20Live%20Projects-13-7C3AED?style=flat-square&labelColor=0B1020" alt="13 live projects"/>
 <img src="https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-06B6D4?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Hosted on GitHub Pages"/>
@@ -239,52 +240,261 @@ More experiments, learning projects and development work are available in my Git
 
 #### 🧱 HTML Mastery Projects
 
-<img width="72%" src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:8B5CF6&height=3&section=header&animation=fadeIn" alt="HTML Mastery gradient divider"/>
+<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:8B5CF6&height=4&section=header&animation=fadeIn" alt="HTML Mastery animated divider"/>
 
-<table align="center" width="82%">
+<br/>
+
+<table align="center" width="90%">
 <tr>
 <td width="50%" valign="top">
 
-**🙋 Personal Introduction**<br/>
+<div align="center">
+
+**🙋 Personal Introduction**
+
+<sub>A simple, responsive personal website built while learning web development.</sub>
+
+<br/><br/>
+
 <a href="https://sakib228.github.io/HTML-Mastery-Projects/01-Personal-Introduction/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Personal Introduction"/>
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Personal Introduction"/>
 </a>
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
-**📰 Blog Page**<br/>
+<div align="center">
+
+**📰 Blog Page**
+
+<sub>A simple, responsive blog homepage ("Sakib's Blog") built to practise HTML, CSS and a little JavaScript.</sub>
+
+<br/><br/>
+
 <a href="https://sakib228.github.io/HTML-Mastery-Projects/02-Blog-Page/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Blog Page"/>
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Blog Page"/>
 </a>
+
+</div>
 
 </td>
 </tr>
+
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
-**📝 Registration Form**<br/>
+<div align="center">
+
+**📝 Registration Form**
+
+<sub>A frontend-only practice project for HTML forms, CSS styling and basic JavaScript validation.</sub>
+
+<br/><br/>
+
 <a href="https://sakib228.github.io/HTML-Mastery-Projects/03-Registration-Form/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Registration Form"/>
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Registration Form"/>
 </a>
+
+</div>
 
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 
-**🗂️ Portfolio**<br/>
+<div align="center">
+
+**🗂️ Portfolio**
+
+<sub>A responsive portfolio built with HTML5, CSS3 and vanilla JavaScript.</sub>
+
+<br/><br/>
+
 <a href="https://sakib228.github.io/HTML-Mastery-Projects/04-Portfolio/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Portfolio"/>
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Portfolio"/>
 </a>
+
+</div>
 
 </td>
 </tr>
+
 <tr>
 <td colspan="2" valign="top">
 
-**📈 Student Productivity Dashboard** *(Final Project)*<br/>
+<div align="center">
+
+**📈 Student Productivity Dashboard** *(Final Project)*
+
+<sub>A small web app for organizing tasks and tracking a daily study goal.</sub>
+
+<br/><br/>
+
 <a href="https://sakib228.github.io/HTML-Mastery-Projects/05-Final-Project/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Student Productivity Dashboard"/>
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Student Productivity Dashboard"/>
 </a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<br/><br/>
+
+<!-- ================= JAVASCRIPT MASTERY ================= -->
+
+#### ⚡ JavaScript Mastery — Mini Projects
+
+<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:8B5CF6&height=4&section=header&animation=fadeIn" alt="JavaScript Mastery animated divider"/>
+
+<br/>
+
+<table align="center" width="90%">
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**🧮 Simple Calculator**
+
+<sub>A responsive calculator for basic arithmetic, with decimal and keyboard support.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Simple%20Calculator/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Simple Calculator"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**✅ Todo List**
+
+<sub>Add, edit, delete and filter daily tasks, saved even after a page refresh.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Todo%20List/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Todo List"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**🎓 Student Management System**
+
+<sub>Add, edit, delete and search student records with grades, saved in LocalStorage.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Student%20Management%20System/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Student Management System"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**❓ Quiz Application**
+
+<sub>Answer quiz questions, follow your progress and see your result summary.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Quiz%20Application/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Quiz Application"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**⛅ Weather Application**
+
+<sub>Search any city to see its current weather using the OpenWeatherMap API.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Weather%20Application/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Weather Application"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**🔐 Random Password Generator**
+
+<sub>Create random passwords with custom length and character options, then copy them.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Random-Password-Generator/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Random Password Generator"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**💰 Expense Tracker**
+
+<sub>Track income and expenses and see your current balance instantly.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Expense-Tracker/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Expense Tracker"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+**🛒 Shopping Cart**
+
+<sub>Add products to a cart, change quantities and see the total price.</sub>
+
+<br/><br/>
+
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Shopping-Cart/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Shopping Cart"/>
+</a>
+
+</div>
 
 </td>
 </tr>
@@ -292,86 +502,7 @@ More experiments, learning projects and development work are available in my Git
 
 <br/>
 
-<!-- ================= JAVASCRIPT MASTERY ================= -->
-
-#### ⚡ JavaScript Mastery — Mini Projects
-
-<img width="72%" src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:8B5CF6&height=3&section=header&animation=fadeIn" alt="JavaScript Mastery gradient divider"/>
-
-<table align="center" width="82%">
-<tr>
-<td width="50%" valign="top">
-
-**🧮 Simple Calculator**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Simple%20Calculator/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Simple Calculator"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-**✅ Todo List**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Todo%20List/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Todo List"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**🎓 Student Management System**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Student%20Management%20System/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Student Management System"/>
-</a>
-
-</td>
-<td valign="top">
-
-**❓ Quiz Application**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Quiz%20Application/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Quiz Application"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**⛅ Weather Application**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Weather%20Application/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Weather Application"/>
-</a>
-
-</td>
-<td valign="top">
-
-**🔐 Random Password Generator**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Random-Password-Generator/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Random Password Generator"/>
-</a>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**💰 Expense Tracker**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Expense-Tracker/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Expense Tracker"/>
-</a>
-
-</td>
-<td valign="top">
-
-**🛒 Shopping Cart**<br/>
-<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Shopping-Cart/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Shopping Cart"/>
-</a>
-
-</td>
-</tr>
-</table>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=600&height=35&lines=BUILDING+PROJECTS+%7C+LEARNING+NEW+SKILLS;TURNING+IDEAS+INTO+REALITY+%F0%9F%9A%80" alt="Animated project collection footer"/>
 
 </div>
 
