@@ -1,11 +1,10 @@
-
 <div align="center">
 
 <!-- ================= HERO ================= -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,25:172554,60:6D28D9,100:00A3FF&height=280&section=header&text=MD.%20SAKIB%20HOSSAIN&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=LEARN%20WITH%20SAKIB%20%E2%80%A2%20ASPIRING%20FRONTEND%20DEVELOPER&descSize=15&descColor=CBD5E1&descAlignY=55&animation=fadeIn" alt="MD Sakib Hossain - Learn With Sakib developer banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,30:312E81,65:7C3AED,100:06B6D4&height=280&section=header&text=MD.%20SAKIB%20HOSSAIN&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=LEARN%20WITH%20SAKIB%20%E2%80%A2%20ASPIRING%20FRONTEND%20DEVELOPER&descSize=15&descColor=E2E8F0&descAlignY=55&animation=fadeIn" alt="MD Sakib Hossain - Learn With Sakib developer banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=700&color=00A3FF&center=true&vCenter=true&width=800&height=55&lines=Hey%2C+I'm+Sakib+Hossain+%F0%9F%91%8B;Aspiring+Frontend+Developer+%F0%9F%92%BB;JavaScript+%7C+React+%7C+Tailwind+CSS;Building+Modern+%26+Responsive+Web+Experiences;Always+Learning.+Always+Building.+%F0%9F%9A%80" alt="Animated typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&height=55&lines=Hey%2C+I%27m+Sakib+Hossain+%F0%9F%91%8B;Aspiring+Frontend+Developer+%F0%9F%92%BB;JavaScript+%7C+React+%7C+Tailwind+CSS;Building+Modern+%26+Responsive+Web+Experiences;Always+Learning.+Always+Building.+%F0%9F%9A%80" alt="Animated typing introduction"/>
 
 <br/>
 
@@ -14,19 +13,19 @@
 <br/>
 
 <a href="https://github.com/sakib228">
-<img src="https://img.shields.io/badge/GitHub-Follow-080D1A?style=for-the-badge&logo=github&logoColor=white&labelColor=6D28D9" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-0B1020?style=for-the-badge&logo=github&logoColor=white&labelColor=7C3AED" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/md-sakib-hossain-dev/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-080D1A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn"/>
 </a>
 <a href="mailto:sakinhossainmd1@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-080D1A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-0B1020?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sakib228&style=for-the-badge&color=00A3FF&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/sakib228?style=for-the-badge&color=8B5CF6&labelColor=080D1A&logo=github&label=FOLLOWERS" alt="GitHub followers"/>
+<img src="https://komarev.com/ghpvc/?username=sakib228&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/sakib228?style=for-the-badge&color=A855F7&labelColor=0B1020&logo=github&label=FOLLOWERS" alt="GitHub followers"/>
 
 <br/><br/>
 
@@ -38,9 +37,9 @@
 
 <div align="center">
 
-## ✦ ABOUT ME
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=500&height=45&lines=%E2%9C%A6+ABOUT+ME" alt="About Me"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 </div>
 
@@ -69,9 +68,9 @@ I enjoy exploring modern web technologies, developing responsive interfaces, and
 
 <div align="center">
 
-## ✦ TECH STACK & TOOLKIT
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=600&height=45&lines=%E2%9C%A6+TECH+STACK+%26+TOOLKIT" alt="Tech Stack and Toolkit"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 ### `01` — Programming Languages
 
@@ -87,9 +86,9 @@ I enjoy exploring modern web technologies, developing responsive interfaces, and
 
 <br/>
 
-<img src="https://img.shields.io/badge/Responsive%20Design-080D1A?style=for-the-badge&logo=googlechrome&logoColor=00A3FF" alt="Responsive design"/>
-<img src="https://img.shields.io/badge/UI%2FUX%20Design-080D1A?style=for-the-badge&logo=figma&logoColor=8B5CF6" alt="UI UX design"/>
-<img src="https://img.shields.io/badge/Web%20Development-080D1A?style=for-the-badge&logo=webflow&logoColor=00A3FF" alt="Web development"/>
+<img src="https://img.shields.io/badge/Responsive%20Design-0B1020?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Responsive design"/>
+<img src="https://img.shields.io/badge/UI%2FUX%20Design-0B1020?style=for-the-badge&logo=figma&logoColor=A855F7" alt="UI UX design"/>
+<img src="https://img.shields.io/badge/Web%20Development-0B1020?style=for-the-badge&logo=webflow&logoColor=22D3EE" alt="Web development"/>
 
 </div>
 
@@ -99,9 +98,9 @@ I enjoy exploring modern web technologies, developing responsive interfaces, and
 
 <div align="center">
 
-## ✦ FEATURED PROJECTS
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=600&height=45&lines=%E2%9C%A6+FEATURED+PROJECTS" alt="Featured Projects"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 *Some projects from my learning and development journey.*
 
@@ -118,7 +117,7 @@ An interactive project exploring the Coin Change problem and state-space concept
 **Technologies:** Check repository
 
 <a href="https://sakib228.github.io/coin-change-state-space-explorer-project/">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-00A3FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Coin Change project"/>
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Coin Change project"/>
 </a>
 
 </td>
@@ -131,7 +130,7 @@ A Python-related Coin Change project. The supplied live URL is currently the sam
 **Technologies:** Python
 
 <a href="https://sakib228.github.io/coin-change-state-space-explorer-project/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Coin Change demo"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Coin Change demo"/>
 </a>
 
 </td>
@@ -147,7 +146,7 @@ An agriculture-focused project designed to present a digital experience around a
 **Technologies:** Check repository
 
 <a href="https://sakib228.github.io/sdp-project/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-00A3FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Amader Krishi"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Amader Krishi"/>
 </a>
 
 </td>
@@ -160,7 +159,7 @@ An interactive issue-tracking interface for exploring and managing issues.
 **Technologies:** Check repository
 
 <a href="https://sakib228.github.io/Ph-assignment-5/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open GitHub Issue Tracker"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open GitHub Issue Tracker"/>
 </a>
 
 </td>
@@ -176,7 +175,7 @@ A web-based project focused on operating-system-related content.
 **Technologies:** Check repository
 
 <a href="https://sakib228.github.io/operating-system/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-00A3FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open E-Shob"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open E-Shob"/>
 </a>
 
 </td>
@@ -189,7 +188,7 @@ A job-tracking interface built as part of a frontend development assignment.
 **Technologies:** Check repository
 
 <a href="https://sakib228.github.io/PH-assainment_4/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Job Tracker"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Job Tracker"/>
 </a>
 
 </td>
@@ -205,7 +204,7 @@ A web project exploring a modern technology-focused website interface.
 **Technologies:** Check repository
 
 <a href="https://sakib228.github.io/programming-hero-b13-2nd-projects-/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-00A3FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open TechWave"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open TechWave"/>
 </a>
 
 </td>
@@ -216,7 +215,146 @@ A web project exploring a modern technology-focused website interface.
 More experiments, learning projects and development work are available in my GitHub repositories.
 
 <a href="https://github.com/sakib228?tab=repositories">
-<img src="https://img.shields.io/badge/ALL%20REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/>
+<img src="https://img.shields.io/badge/ALL%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+### 🌐 Live Project Collection
+
+<img src="https://img.shields.io/badge/Total%20Live%20Projects-13-7C3AED?style=flat-square&labelColor=0B1020" alt="13 live projects"/>
+<img src="https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-06B6D4?style=flat-square&labelColor=0B1020&logo=github&logoColor=white" alt="Hosted on GitHub Pages"/>
+
+</div>
+
+#### 🧱 HTML Mastery Projects
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**🙋 Personal Introduction**<br/>
+<a href="https://sakib228.github.io/HTML-Mastery-Projects/01-Personal-Introduction/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Personal Introduction"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+**📰 Blog Page**<br/>
+<a href="https://sakib228.github.io/HTML-Mastery-Projects/02-Blog-Page/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Blog Page"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**📝 Registration Form**<br/>
+<a href="https://sakib228.github.io/HTML-Mastery-Projects/03-Registration-Form/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Registration Form"/>
+</a>
+
+</td>
+<td valign="top">
+
+**🗂️ Portfolio**<br/>
+<a href="https://sakib228.github.io/HTML-Mastery-Projects/04-Portfolio/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Portfolio"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**📈 Student Productivity Dashboard** *(Final Project)*<br/>
+<a href="https://sakib228.github.io/HTML-Mastery-Projects/05-Final-Project/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Student Productivity Dashboard"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+#### ⚡ JavaScript Mastery — Mini Projects
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+**🧮 Simple Calculator**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Simple%20Calculator/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Simple Calculator"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+**✅ Todo List**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Todo%20List/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Todo List"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**🎓 Student Management System**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Student%20Management%20System/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Student Management System"/>
+</a>
+
+</td>
+<td valign="top">
+
+**❓ Quiz Application**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Quiz%20Application/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Quiz Application"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**⛅ Weather Application**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Weather%20Application/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Weather Application"/>
+</a>
+
+</td>
+<td valign="top">
+
+**🔐 Random Password Generator**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Random-Password-Generator/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Random Password Generator"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**💰 Expense Tracker**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Expense-Tracker/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Expense Tracker"/>
+</a>
+
+</td>
+<td valign="top">
+
+**🛒 Shopping Cart**<br/>
+<a href="https://sakib228.github.io/JavaScript-Mastery/Mini%20Projects/Shopping-Cart/">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open Shopping Cart"/>
 </a>
 
 </td>
@@ -229,9 +367,9 @@ More experiments, learning projects and development work are available in my Git
 
 <div align="center">
 
-## ✦ CURRENTLY LEARNING
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=600&height=45&lines=%E2%9C%A6+CURRENTLY+LEARNING" alt="Currently Learning"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 | Technology | Learning Focus |
 |:---|:---|
@@ -253,9 +391,9 @@ More experiments, learning projects and development work are available in my Git
 
 <div align="center">
 
-## ✦ GITHUB ANALYTICS DASHBOARD
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=700&height=45&lines=%E2%9C%A6+GITHUB+ANALYTICS+DASHBOARD" alt="GitHub Analytics Dashboard"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 <br/>
 
@@ -267,15 +405,17 @@ More experiments, learning projects and development work are available in my Git
 
 ### 02 / Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=sakib228&theme=dark&hide_border=true&background=080D1A&ring=00A3FF&fire=8B5CF6&currStreakLabel=00A3FF&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=sakib228&theme=dark&hide_border=true&border_radius=12&background=0B1020&ring=22D3EE&fire=A855F7&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak"/>
 
 <br/>
 
 ### 03 / Contribution Calendar
 
-<img width="100%" src="https://contribkit.app/user/sakib228.svg" alt="GitHub Dynamic Contribution Calendar"/>
+<img width="100%" src="https://ghchart.rshah.org/22D3EE/sakib228" alt="GitHub Contribution Calendar"/>
 
 <sub>Contribution activity updates automatically from GitHub's public contribution data.</sub>
+
+</div>
 
 ---
 
@@ -283,9 +423,9 @@ More experiments, learning projects and development work are available in my Git
 
 <div align="center">
 
-## ✦ CONTRIBUTION SNAKE
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=600&height=45&lines=%E2%9C%A6+CONTRIBUTION+SNAKE" alt="Contribution Snake"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 <br/>
 
@@ -307,9 +447,9 @@ More experiments, learning projects and development work are available in my Git
 
 <div align="center">
 
-## ✦ DEVELOPER MINDSET
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=600&height=45&lines=%E2%9C%A6+DEVELOPER+MINDSET" alt="Developer Mindset"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 <br/>
 
@@ -381,13 +521,13 @@ More experiments, learning projects and development work are available in my Git
 
 <div align="center">
 
-## ✦ EDUCATION & ACADEMIC BACKGROUND
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=800&height=45&lines=%E2%9C%A6+EDUCATION+%26+ACADEMIC+BACKGROUND" alt="Education and Academic Background"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/ACADEMIC%20JOURNEY-CSE%20%7C%20SCIENCE-080D1A?style=for-the-badge&labelColor=6D28D9" alt="Academic journey"/>
+<img src="https://img.shields.io/badge/ACADEMIC%20JOURNEY-CSE%20%7C%20SCIENCE-0B1020?style=for-the-badge&labelColor=7C3AED" alt="Academic journey"/>
 
 <br/><br/>
 
@@ -467,7 +607,7 @@ Faridpur
 
 <br/>
 
-<img src="https://img.shields.io/badge/University-BUBT-080D1A?style=for-the-badge&logo=google-scholar&logoColor=8B5CF6" alt="BUBT"/>
+<img src="https://img.shields.io/badge/University-BUBT-0B1020?style=for-the-badge&logo=google-scholar&logoColor=A855F7" alt="BUBT"/>
 
 </div>
 
@@ -477,9 +617,9 @@ Faridpur
 
 <div align="center">
 
-## ✦ LET'S CONNECT
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=false&width=600&height=45&lines=%E2%9C%A6+LET%27S+CONNECT" alt="Let's Connect"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:00A3FF,100:8B5CF6&height=3"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:818CF8,100:C084FC&height=3" alt=""/>
 
 <br/>
 
@@ -508,7 +648,7 @@ I'm always open to learning, sharing ideas, connecting with developers and colla
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=900&color=00A3FF&center=true&vCenter=true&width=650&height=45&lines=Thanks+for+visiting+my+profile!+%E2%9C%A8;Let's+build+something+amazing!;Keep+Learning.+Keep+Growing.+%F0%9F%9A%80" alt="Animated footer message"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&height=45&lines=Thanks+for+visiting+my+profile%21+%E2%9C%A8;Let%27s+build+something+amazing%21;Keep+Learning.+Keep+Growing.+%F0%9F%9A%80" alt="Animated footer message"/>
 
 <br/>
 
@@ -520,7 +660,7 @@ I'm always open to learning, sharing ideas, connecting with developers and colla
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,50:6D28D9,100:00A3FF&height=145&section=footer" alt="Blue purple animated footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:7C3AED,100:06B6D4&height=145&section=footer&animation=fadeIn" alt="Footer banner"/>
 
 <sub>© MD. Sakib Hossain • LEARN WITH SAKIB</sub>
 
