@@ -518,7 +518,15 @@ More experiments, learning projects and development work are available in my Git
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=600&height=35&lines=BUILDING+PROJECTS+%7C+LEARNING+NEW+SKILLS;TURNING+IDEAS+INTO+REALITY+%F0%9F%9A%80" alt="Animated project collection footer"/>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=800&height=50&lines=BUILDING+PROJECTS+%7C+LEARNING+NEW+SKILLS;TURNING+IDEAS+INTO+REALITY+%F0%9F%9A%80"
+    alt="Animated project collection footer"
+    width="100%"
+  />
+</p>
+
 
 </div>
 
